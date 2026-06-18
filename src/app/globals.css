@@ -1,0 +1,224 @@
+@import '@fontsource-variable/plus-jakarta-sans';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --primary: 212 100% 16%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 24 93% 51%;
+    --secondary-foreground: 0 0% 100%;
+    --background: 0 0% 100%;
+    --foreground: 0 0% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 10%;
+    --muted: 220 15% 97%;
+    --muted-foreground: 220 10% 46%;
+    --accent: 24 93% 51%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 220 15% 91%;
+    --input: 220 15% 91%;
+    --ring: 212 100% 16%;
+    --radius: 0.75rem;
+    --font-jakarta: 'Plus Jakarta Sans Variable', system-ui, sans-serif;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: var(--font-jakarta);
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  ::selection {
+    @apply bg-primary text-primary-foreground;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold tracking-tight;
+  }
+
+  h1 {
+    @apply text-display-md lg:text-display-lg;
+  }
+
+  h2 {
+    @apply text-display-sm lg:text-display-md;
+  }
+
+  h3 {
+    @apply text-heading-xl lg:text-display-sm;
+  }
+
+  h4 {
+    @apply text-heading-lg;
+  }
+
+  h5 {
+    @apply text-heading-md;
+  }
+
+  h6 {
+    @apply text-heading-sm;
+  }
+
+  p {
+    @apply text-body-md;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/80 backdrop-blur-xl border border-white/20 shadow-2xl;
+  }
+
+  .premium-gradient {
+    background: linear-gradient(135deg, #022650 0%, #0250a0 50%, #022650 100%);
+  }
+
+  .accent-gradient {
+    background: linear-gradient(135deg, #F26C13 0%, #f9a34d 100%);
+  }
+
+  .hero-gradient {
+    background: linear-gradient(180deg, rgba(2, 38, 80, 0.95) 0%, rgba(2, 38, 80, 1) 100%);
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, #F26C13 0%, #f9a34d 100%);
+  }
+
+  .section-padding {
+    @apply py-section;
+  }
+
+  .container-padding {
+    @apply px-6 md:px-12 lg:px-20;
+  }
+
+  .hover-lift {
+    @apply transition-all duration-500 ease-out;
+  }
+
+  .hover-lift:hover {
+    @apply -translate-y-2 shadow-2xl;
+  }
+
+  .card-shine {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .card-shine::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.1),
+      transparent
+    );
+    transition: left 0.5s ease;
+  }
+
+  .card-shine:hover::before {
+    left: 100%;
+  }
+
+  .stat-card {
+    @apply relative overflow-hidden rounded-2xl bg-white p-8 shadow-lg border border-gray-100;
+  }
+
+  .stat-card::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 150px;
+    height: 150px;
+    background: linear-gradient(135deg, rgba(242, 108, 19, 0.1) 0%, transparent 100%);
+    border-radius: 0 0 0 100%;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 bg-primary text-white font-semibold rounded-full shadow-lg shadow-primary/30 hover:shadow-xl hover:shadow-primary/40 transition-all;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 bg-secondary text-white font-semibold rounded-full shadow-lg shadow-secondary/30 hover:shadow-xl hover:shadow-secondary/40 transition-all;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 px-6 py-3 bg-transparent text-primary font-semibold rounded-full border-2 border-primary hover:bg-primary hover:text-white transition-all;
+  }
+
+  .section-badge {
+    @apply inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-semibold bg-primary/10 text-primary;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .text-pretty {
+    text-wrap: pretty;
+  }
+
+  .animation-delay-100 {
+    animation-delay: 100ms;
+  }
+
+  .animation-delay-200 {
+    animation-delay: 200ms;
+  }
+
+  .animation-delay-300 {
+    animation-delay: 300ms;
+  }
+
+  .animation-delay-400 {
+    animation-delay: 400ms;
+  }
+
+  .animation-delay-500 {
+    animation-delay: 500ms;
+  }
+
+  .animation-delay-600 {
+    animation-delay: 600ms;
+  }
+
+  .bg-grid-pattern {
+    background-image:
+      linear-gradient(to right, rgba(2, 38, 80, 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(2, 38, 80, 0.05) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+
+  .bg-dots-pattern {
+    background-image: radial-gradient(circle at 2px 2px, rgba(2, 38, 80, 0.1) 1px, transparent 0);
+    background-size: 24px 24px;
+  }
+}

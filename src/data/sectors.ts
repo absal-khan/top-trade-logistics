@@ -1,0 +1,86 @@
+import { Briefcase, Truck, Building2, Mountain, Factory, HardHat, Laptop } from 'lucide-react';
+import { Sector } from '@/types';
+
+export const sectors: Sector[] = [
+  {
+    id: 'trading',
+    name: 'Trading',
+    icon: 'Briefcase',
+    description: 'Global trade solutions connecting markets across continents',
+    details: 'Our trading division handles import-export operations across Asia, Europe, and Africa, dealing in commodities, industrial goods, and consumer products.',
+    image: 'https://images.pexels.com/photo-3184296/pexels-photo-3184296.jpeg?auto=compress&cs=tinysrgb&w=600',
+    stats: { value: '$2B+', label: 'Annual Trade Volume' },
+    color: 'from-blue-500 to-cyan-500',
+  },
+  {
+    id: 'logistics',
+    name: 'Logistics',
+    icon: 'Truck',
+    description: 'End-to-end supply chain and logistics excellence',
+    details: 'State-of-the-art warehousing, fleet management, and last-mile delivery services powered by cutting-edge logistics technology.',
+    image: 'https://images.pexels.com/photo-2199293/pexels-photo-2199293.jpeg?auto=compress&cs=tinysrgb&w=600',
+    stats: { value: '10M+', label: 'Shipments Annually' },
+    color: 'from-green-500 to-emerald-500',
+  },
+  {
+    id: 'real-estate',
+    name: 'Real Estate',
+    icon: 'Building2',
+    description: 'Premium commercial and residential developments',
+    details: 'Developing iconic properties across Saudi Arabia including commercial towers, residential communities, and mixed-use developments.',
+    image: 'https://images.pexels.com/photo-323780/pexels-photo-323780.jpeg?auto=compress&cs=tinysrgb&w=600',
+    stats: { value: '5M+', label: 'Sq ft Developed' },
+    color: 'from-amber-500 to-orange-500',
+  },
+  {
+    id: 'mining',
+    name: 'Mining',
+    icon: 'Mountain',
+    description: 'Responsible mineral extraction and processing',
+    details: 'Operating multiple mining concessions across the Kingdom, extracting industrial minerals and precious metals sustainably.',
+    image: 'https://images.pexels.com/photo-273022/pexels-photo-273022.jpeg?auto=compress&cs=tinysrgb&w=600',
+    stats: { value: '3', label: 'Active Mining Sites' },
+    color: 'from-zinc-500 to-stone-600',
+  },
+  {
+    id: 'manufacturing',
+    name: 'Manufacturing',
+    icon: 'Factory',
+    description: 'Industrial production and manufacturing excellence',
+    details: 'Advanced manufacturing facilities producing construction materials, industrial goods, and consumer products for local and export markets.',
+    image: 'https://images.pexels.com/photo-221247/pexels-photo-221247.jpeg?auto=compress&cs=tinysrgb&w=600',
+    stats: { value: '12', label: 'Product Lines' },
+    color: 'from-violet-500 to-purple-600',
+  },
+  {
+    id: 'contracting',
+    name: 'Contracting',
+    icon: 'HardHat',
+    description: 'Construction and engineering services',
+    details: 'Full-service contracting capabilities including infrastructure, commercial construction, and specialized engineering projects.',
+    image: 'https://images.pexels.com/photo-1216586/pexels-photo-1216586.jpeg?auto=compress&cs=tinysrgb&w=600',
+    stats: { value: '100+', label: 'Projects Completed' },
+    color: 'from-rose-500 to-red-500',
+  },
+  {
+    id: 'it-solutions',
+    name: 'IT Solutions',
+    icon: 'Laptop',
+    description: 'Digital transformation and technology services',
+    details: 'Providing enterprise software solutions, cybersecurity, cloud infrastructure, and digital transformation consulting.',
+    image: 'https://images.pexels.com/photo-1181677/pexels-photo-1181677.jpeg?auto=compress&cs=tinysrgb&w=600',
+    stats: { value: '50+', label: 'Enterprise Clients' },
+    color: 'from-teal-500 to-cyan-600',
+  },
+];
+
+// Icon mapping for sectors
+export const sectorIcons = {
+  Briefcase,
+  Truck,
+  Building2,
+  Mountain,
+  Factory,
+  HardHat,
+  Laptop,
+} as const;
